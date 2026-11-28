@@ -73,4 +73,32 @@ My experience spans enterprise platforms, connected devices, consumer products a
 
 ## TECHNOLOGY & TOOLS
 
-I'm interested in
+I'm interested in understanding technology not just as an implementation detail, but as an integral part of product strategy and execution.
+
+Product Development: Astro · React · TypeScript · Tailwind CSS · Markdown / MDX
+
+Data & Engineering: Python · SQL · Data Analytics
+
+Platforms & Infrastructure: GitHub · Cloudflare Pages · Supabase
+
+Technologies listed reflect my current product-building environment and areas of technical exploration; they are not intended to imply equal depth of expertise across every tool.
+
+ABOUT PRODUCTCODEX
+
+ProductCodex is my independent publication and product portfolio focused on Product Management, Artificial Intelligence and technology.
+
+It documents the thinking behind real products: the problems being addressed, the decisions being made, the trade-offs involved and the process of turning ideas into working software.
+
+The objective is simple: combine rigorous product thinking with hands-on building.
+
+Explore ProductCodex
+
+LET'S CONNECT
+
+I'm interested in connecting with product leaders, founders, engineers and people building meaningful technology products.
+
+Website: productcodex.com
+
+Email: abhi@productcodex.com
+
+Location: Toronto, Canada
